@@ -1,0 +1,63 @@
+{
+  "backgroundColor" : "#0b0907",
+  "category" : "media",
+  "controls" : {
+    "buttons" : [
+      {
+        "key" : "enter",
+        "label" : "Read"
+      },
+      {
+        "key" : "backspace",
+        "label" : "Back"
+      },
+      {
+        "key" : "b",
+        "label" : "Keep, mark"
+      },
+      {
+        "key" : "c",
+        "label" : "Ways, parts"
+      },
+      {
+        "key" : "q",
+        "label" : "Last book"
+      },
+      {
+        "key" : "e",
+        "label" : "Next book"
+      },
+      {
+        "key" : "a",
+        "label" : "Read aloud"
+      }
+    ],
+    "menu" : "escape",
+    "pads" : [
+      {
+        "down" : "down",
+        "left" : "left",
+        "right" : "right",
+        "up" : "up"
+      }
+    ]
+  },
+  "display" : "standalone",
+  "entry" : "index.html",
+  "layout" : "adaptive",
+  "runs" : "device",
+  "runtime" : "html",
+  "summary" : "Something to read for the time you have. A book's own first lines, lit by candlelight in the dark; then the page forms around them and you keep reading. About 26,000 out-of-copyright books, with a proper reader.",
+  "symbol" : "flame",
+  "theme" : "dark",
+  "title" : "Taper",
+  "version" : 1,
+  "window" : {
+    "height" : 860,
+    "minHeight" : 480,
+    "minWidth" : 360,
+    "rememberFrame" : true,
+    "titlebar" : "tall",
+    "width" : 1280
+  }
+}
